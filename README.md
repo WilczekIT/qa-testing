@@ -1,5 +1,4 @@
 # qa-testing
-Manual software testing with test cases, bug, reports and test documentation.
 
 This repository contains my practical manual software testing portfolio.
 
