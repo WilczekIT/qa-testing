@@ -2,150 +2,145 @@
 
 # 1. Project Overview
 
-The purpose of this test plan is to define the scope, objectives, approach, and testing activities for the QA Practice web application.
+The objective of this project is to perform manual testing of the Student Registration Form on QA Practice.
 
-The project is part of my QA Testing Portfolio and is intended to demonstrate practical manual testing skills.
+The testing focuses on form functionality, input validation, user interactions, and successful or unsuccessful form submission.
 
 # 2. Application Under Test
 
 - Application: QA Practice
 
+- Module: Student Registration Form
+
 - URL: https://www.qa-practice.com/forms/practice-form
 
-- Application type: Student Registration Form
+- Testing Type: Manual Testing
 
-- Testing method: Manual testing
-
-- Browser: Google Chrome
-
-- Operating System: Windows
+- Testing Approach: Black-box Testing
 
 # 3. Testing Objectives
 
 The main objectives are:
 
-- Checking whether a user can correctly fill out and submit a form.
+- Verify all available form fields.
 
-- Verifying the accuracy of validation for mandatory fields.
+- Check mandatory field validation.
 
-- Testing how the form responds to valid and invalid input data.
+- Verify email format validation.
 
-- Verifying the functionality of interactive elements, such as drop-down lists, radio buttons, checkboxes, and calendars.
+- Test mobile number input.
 
-- Checking the ability to add attachments.
+- Verify gender selection.
 
-- Verifying the accuracy of messages displayed after a form is submitted.
+- Test date picker functionality.
 
-- Identifying functional errors and issues that affect user experience.
+- Verify subjects search and selection.
+
+- Test multiple hobby selections.
+
+- Verify picture upload.
+
+- Test State and City dropdowns.
+
+- Verify form submission and confirmation message.
 
 # 4. Scope Of Testing
 
 # In Scope:
 
-- Functional testing of the registration process.
+- First Name and Last Name
 
-- Data integrity testing.
+- Email
 
-- Validation testing for mandatory and optional fields.
+- Gender
 
-- Positive and negative testing.
+- Mobile Number
 
-- Boundary value testing.
+- Date of Birth
 
-- Testing of text input fields.
+- Subjects
 
-- Testing of radio buttons and checkboxes.
+- Hobbies
 
-- Testing of drop-down lists (e.g., for country and city).
+- Picture
 
-- Testing of date-of-birth selection.
+- Current Address
 
-- Testing of field-clearing/reset functionality.
+- State and City
 
-- Testing of dependencies between fields.
-
-- Testing of the "Submit" button functionality.
-
-- Verification of validation messages and submission confirmation.
-
-- Basic user interface (UI) testing.
+- Submit functionality
 
 # Out Of Scope:
 
-- Performance and load testing.
+- Performance and load testing
 
-- Penetration testing and advanced security testing.
+- Security penetration testing
 
-- API testing.
+- Database testing
 
-- Database testing.
+- Backend code testing
 
-- Testing of internal backend logic.
-
-- Cross-browser compatibility testing.
-
-- Responsiveness testing for mobile devices.
-
-- Comprehensive accessibility testing (WCAG).
-
-- Testing of other functionalities on the QA Practice website.
-
-- Test automation.
+- Testing unrelated website modules
 
 # 5. Testing Types
 
 - Functional Testing
 
-- UI Testing
+- Positive Testing
 
 - Negative Testing
 
-- Regression Testing
+- Boundary Value Testing
+
+- UI Testing
 
 - Exploratory Testing
+
+- Regression Testing
 
 # 6. Test Environment
 
 | Component | Configuration |
-| :---: | :---: |
+| :--- | :--- |
+| Application | QA Practice |
 | Operating System | Windows |
 | Browser | Google Chrome |
-| Application | QA Practice |
-| Testing Type | Manual |
-| Test Management | Markdown / GitHub |
+| Browser Version |  |
+| Testing Method | Manual |
+| Documentation | GitHub/Markdown | 
 | Evidence | PNG screenshots |
-
-Record the actual browser and OS versions used during execution.
 
 # 7. Entry Criteria
 
-- Application is accessible.
+- Registration form is accessible.
 
-- Test scenarios are prepared.
+- Test cases are prepared.
 
-- Test environment is available.
+- Test data is available.
 
-- Test data is prepared.
+- Browser is ready.
 
 # 8. Exit Criteria
 
-- Planned test cases have been executed or their status documented.
+- Planned test cases are executed or marked with an appropriate status.
 
-- Test results have been recorded.
+- Results are documented.
 
-- Identified defects have been documented.
+- Confirmed defects are reported.
 
-- Relevant screenshots have been attached.
+- Relevant screenshots are attached.
 
-- Test summary has been prepared.
+- Test summary is completed.
 
 # 9. Risks
 
-- Application availability may change.
+- The application may be unavailable.
 
-- Demo application behavior may be intentionally different for some test accounts.
+- Validation behavior may change.
 
-- Some functionalities may be restricted by the demo environment.
+- Some dropdown options may depend on previous selections.
+
+- File upload may be restricted by the application.
 
 # 10. Deliverables
 
@@ -156,6 +151,12 @@ Record the actual browser and OS versions used during execution.
 - Bug Reports
 
 - Regression Checklist
+
+- Test Summary
+
+- Test Data
+
+- Screenshots
 
 - Test Summary
 
