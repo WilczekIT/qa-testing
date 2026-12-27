@@ -1,62 +1,96 @@
 # qa-testing
 
-This repository contains my practical manual software testing portfolio.
+# 1. About the Project
 
-The purpose of this project is to demonstrate my knowledge of software testing fundamentals, test case design, bug reporting, test documentation, and regression testing.
+This repository contains my manual software testing project focused on the Student Registration Form available on QA Practice.
 
-The project is based on testing a publicly available demo e-commerce application – SauceDemo (Swag Labs).
+The project demonstrates practical knowledge of manual testing, form validation, positive and negative testing, test case design, defect reporting, and test documentation.
 
-# Application Under Test
+# 2. Application Under Test
 
 - Application: QA Practice
 
-- Website: https://www.qa-practice.com/forms/practice-form
+- Module: Student Registration Form
 
-- Application type: Student Registration Form web application
+- URL: https://www.qa-practice.com/forms/practice-form
 
-- Testing approach: Manual testing
+- Application Type: Web Application
 
-- Testing type: Functional testing, UI testing, and regression testing
+- Testing Approach: Manual Testing
 
-# Project Objectives
+- Testing Method: Black-box Testing
 
-- Practice designing and executing test cases.
+# 3. Project Objectives
 
-- Verify application functionality.
+- Verify the functionality of registration form fields.
 
-- Identify and document potential software defects.
+- Test mandatory and optional fields.
 
-- Prepare clear and structured bug reports.
+- Verify input validation.
 
-- Perform regression testing.
+- Test radio buttons and checkboxes.
 
-- Document testing results using screenshots.
+- Verify dropdown functionality.
 
-# Scope of Testing
+- Test file upload functionality.
+
+- Verify form submission.
+
+- Identify and document potential defects.
+
+# 4. Scope of Testing
 
 The following functionalities are covered:
 
-- Login functionality
+1. First Name
+2. Last Name
+3. Email
+4. Gender
+5. Mobile Number
+6. Date of Birth
+7. Subjects
+8. Hobbies
+9. Picture Upload
+10. Current Address
+11. State
+12. City
+13. Submit Button
 
-# Tools & Technologies
+# 5. Testing Types
+
+- Functional Testing
+
+- Positive Testing
+
+- Negative Testing
+
+- Boundary Value Testing
+
+- UI Testing
+
+- Exploratory Testing
+
+- Regression Testing
+
+# 6. Tools & Technologies
 
 - GitHub – test documentation and version control
 
 - Google Chrome – web application testing (DevTools)
 
-- Windows Snipping Tool – screenshots
+- Windows Snipping Tool – screenshot capture
 
 - Markdown – test documentation
 
-# Repository Structure
+# 7. Repository Structure
 
 1. test-plan.md – testing scope and strategy
 
 2. test-cases.md – test scenarios and test cases
 
-3. bug-reports.md – documented defects
+3. bug-reports.md – defect documentation
 
-4. regression-checklist.md – regression test checklist
+4. regression-checklist.md – regression testing checklist
 
 5. test-summary.md – testing execution summary
 
@@ -64,11 +98,11 @@ The following functionalities are covered:
 
 7. screenshots/ – visual evidence of testing
 
-# Test Evidence
+# 8. Test Evidence
 
 Screenshots are included to demonstrate test execution and observed application behavior.
 
-# Author
+# 9. Author
 
 Krzysztof Zieliński (WilczekIT)
 
