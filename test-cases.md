@@ -1,76 +1,461 @@
 # Test Cases - QA Practice
 
-# 1. Login Functionality
+Application: QA Practice
 
-# TC-001 - Login with Valid Credentials
+Module: Student Registration Form
 
-# Priority: High
+Testing Type: Manual Testing
 
-Test Type: Positive Testing
+# 1. First Name
 
-# Preconditions:
-- QA Practice register page is open.
-- Valid demo credentials are available.
+# TC-001 - Enter Valid First Name
 
-# Test Steps:
+Priority: High
+Type: Positive Testing
 
-1. Open https://www.qa-practice.com/forms/practice-form
-2. Enter a valid first name and second name.
-3. Enter the corresponding password.
-4. Click the Login button.
-
-# Expected Result:
-The user should be successfully logged in and redirected to the Student page.
-
-# Actual Result: To be completed after test execution.
-
-# Status: Not Run
-
-# Evidence:
-
-# TC-002 - Login with Invalid Password
-
-# Priority: High
-
-Test Type: Negative Testing
-
-# Preconditions:
-- QA Practice register page is open.
+Preconditions: Registration form is open.
 
 # Test Steps:
 
-1. Enter a valid demo first name and second name.
-2. Enter an incorrect password.
-3. Click the login button.
+1. Enter a valid first name.
+2. Verify the entered value.
 
-# Expected Result:
-The application should reject the login attempt and display an appriopriate error message.
+Expected Result: The field accepts the entered name.
 
-# Actual Result: To be completed after test execution.
+Actual Result: To be completed after test execution.
 
-# Status: Not Run
+Status: Not Run
 
-# Evidence:
+Evidence:
 
-# TC-003 - Login with Empty Fields
+# TC-002 - Submit Form with Empty First Name
 
-# Priority: Medium
-
-# Test Type: Negative Testing
-
-# Preconditions:
-- QA Practice register page is open.
+Priority: High
+Type: Negative Testing
 
 # Test Steps:
-1. Leave the first name field empty.
-2. Leave the last name field empty.
-3. Click the login button.
 
-# Expected Result:
-The application should prevent login and display an appropriate validation message.
+1. Leave First Name empty.
+2. Complete other required fields with valid data.
+3. Click Submit.
 
-# Actual Result: To be completed after test execution.
+Expected Result: The form should prevent submission if First Name is mandatory and display an appropriate validation message.
 
-# Status: Not Run
+Actual Result: To be completed after test execution.
 
-# Evidence:
+Status: Not Run
+
+Evidence:
+
+# 2. Last Name
+
+# TC-003 - Enter Valid Last Name
+
+Priority: High
+Type: Positive Testing
+
+# Test Steps:
+
+1. Enter a valid last name.
+2. Verify the entered value.
+
+Expected Result: The field accepts the entered name.
+
+Actual Result: To be completed after test execution.
+
+Status: Not Run
+
+Evidence:
+
+# TC-004 - Submit Form with Empty Last Name
+
+Priority: High
+Type: Negative Testing
+
+# Test Steps:
+
+1. Leave Last Name empty.
+2. Complete other required fields.
+3. Click Submit.
+
+Expected Result: The form should prevent submission if Last Name is mandatory.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence:
+
+# 3. Email
+
+# TC-005 – Enter Valid Email Address
+
+Priority: High
+Type: Positive Testing
+
+# Steps:
+
+1. Enter qa.test@example.com.
+2. Complete the form.
+3. Submit the form.
+
+Expected Result: The email address is accepted if it meets the application's validation rules.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence:
+
+# TC-006 - Enter Invalid Email Address
+
+Priority: High
+Type: Negative Testing
+
+# Steps:
+
+1. Enter qa.test.example.com.
+2. Attempt to submit the form.
+
+Expected Result: The application should reject the invalid email format if email validation is implemented.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-007 - Enter Email with Empty Value
+
+Priority: Medium
+Type: Negative Testing
+
+# Steps:
+
+1. Leave Email empty.
+2. Complete the remaining fields.
+3. Submit the form.
+
+Expected Result: Record whether the form accepts an empty email or displays a validation message.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence:
+
+# 4. Gender
+
+# TC-008 – Select Gender Option
+
+Priority: High
+Type: Functional Testing
+
+
+# Steps:
+
+1. Select Male.
+2. Verify that the option is selected.
+3. Select Female.
+4. Verify that the selection changes.
+5. Repeat for Other.
+
+Expected Result: One gender option can be selected at a time.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-009 - Submit Form Without Gender Selection
+
+Priority: High
+Type: Negative Testing
+
+
+# Steps:
+
+1. Leave all Gender options unselected.
+2. Complete other required fields.
+3. Click Submit.
+
+Expected Result: The form should prevent submission if Gender is mandatory.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence:
+
+# 5. Mobile Number
+
+# TC-010 - Enter Valid 10-Digit Mobile Number
+
+Priority: High
+Type: Positive Testing
+
+# Steps:
+
+1. Enter 1234567890.
+2. Complete the remaining required fields.
+3. Submit the form.
+
+Expected Result: A 10-digit number is accepted if it satisfies the application's validation rules.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-011 - Enter Mobile Number with Less Than 10 Digits
+
+Priority: High
+Type: Negative Testing
+
+# Steps:
+
+1. Enter 123456789.
+2. Attempt to submit the form.
+
+Expected Result: The application should reject a number that does not contain 10 digits.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-012 - Enter Mobile Number with More Than 10 Digits
+
+Priority: High
+Type: Negative Testing
+
+# Steps:
+
+1. Enter 12345678901.
+2. Attempt to submit the form.
+
+Expected Result: The application should reject a number that contains more than 10 digits.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-013 - Enter Alphabetic Characters in Mobile Field
+
+Priority: Medium
+Type: Negative Testing
+
+# Steps:
+
+1. Attempt to enter abcdefghij.
+2. Observe the field behavior.
+3. Attempt to submit the form.
+
+Expected Result: Alphabetic characters should not be accepted as a valid mobile number.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 6. Date of Birth
+
+# TC-014 – Select Date of Birth
+
+Priority: Medium
+Type: Functional Testing
+
+# Steps:
+
+1. Open the Date of Birth calendar.
+2. Select a valid date.
+3. Verify the displayed date.
+
+Expected Result: The selected date is displayed in the field.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 7. Subjects
+
+# TC-015 – Search and Select Subject
+
+Priority: Medium
+Type: Functional Testing
+
+# Steps:
+
+1. Click the Subjects field.
+2. Enter a subject name.
+3. Select an available suggestion.
+4. Verify the selected subject.
+
+Expected Result: The selected subject is displayed in the field.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 8. Hobbies
+
+# TC-016 – Select Multiple Hobbies
+
+Priority: Medium
+Type: Functional Testing
+
+# Steps:
+
+1. Select Sports.
+2. Select Reading.
+3. Select Music.
+4. Verify all selected options.
+
+Expected Result: Multiple hobby options can be selected independently.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 9. Picture Upload
+
+# TC-017 – Upload Valid Image File
+
+Priority: Medium
+Type: Functional Testing
+
+# Steps:
+
+1. Click Choose File.
+2. Select a valid image file.
+3. Verify the displayed filename.
+
+Expected Result: The selected filename is displayed in the upload field.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-018 – Upload Unsupported File Type
+
+Priority: Medium
+Type: Negative Testing
+
+# Steps:
+
+1. Select a non-image file, for example a .txt file.
+2. Observe the application's behavior.
+
+Expected Result: Record whether the application accepts or rejects the file and whether an appropriate validation message is displayed.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 10. Current Address
+
+# TC-019 – Enter Current Address
+
+Priority: Low
+Type: Functional Testing
+
+# Steps:
+
+1. Enter a sample address.
+2. Verify the entered value.
+
+Expected Result: The address is accepted and displayed in the field.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 11. State and City
+
+# TC-020 – Select State and City
+
+Priority: High
+Type: Functional Testing
+
+# Steps:
+
+1. Open the State dropdown.
+2. Select an available state.
+3. Open the City dropdown.
+4. Select an available city.
+5. Verify both selections.
+
+Expected Result: The selected state and city are displayed correctly. The city options should correspond to the selected state if the application implements dependent dropdowns.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# 12. Form Submission
+
+# TC-021 – Submit Form with Valid Data
+
+Priority: High
+Type: End-to-End Testing
+
+# Steps:
+
+1. Enter valid First Name.
+2. Enter valid Last Name.
+3. Enter a valid Email address.
+4. Select Gender.
+5. Enter a 10-digit Mobile Number.
+6. Select Date of Birth.
+7. Select a Subject.
+8. Select a Hobby.
+9. Upload an image.
+10. Enter Current Address.
+11. Select State and City.
+12. Click Submit.
+
+Expected Result: The application should process the form and display a submission confirmation if all required validation rules are satisfied.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
+
+# TC-022 – Submit Form with Missing Required Fields
+
+Priority: High
+Type: Negative Testing
+
+# Steps:
+
+1. Open the registration form.
+2. Leave required fields empty.
+3. Click Submit.
+
+Expected Result: The application should prevent submission and display appropriate validation feedback.
+
+Actual Result: Not executed.
+
+Status: Not Run
+
+Evidence: 
