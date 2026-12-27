@@ -1,16 +1,17 @@
 # Bug Reports - QA Practice
 
-# Introduction
-This document contains software defects identified during manual testing of the QA Practice application.
+# 1. Introduction
+This document contains defects identified during manual testing of the Student Registration Form on QA Practice.
 
 Only defects confirmed during actual test execution should be documented here.
 
-# Bug Report
+# 2. Bug Report
 
 # BUG-XXX - description would be here
 
 # Environment:
 
+- Application: QA Practice
 - Operating System: Windows
 - Browser: Google Chrome
 - Browser Version:
@@ -31,10 +32,14 @@ Only defects confirmed during actual test execution should be documented here.
 
 # Evidence:
 
-# Defect Summary
+# 3. Defect Summary
 
 | Bug ID | Title | Severity | Priority | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | No confirmed defects documented yet | - | - | - | - |
 
-*This section will be updated after actual test execution.*
+# 4. Notes
+
+All reported defects must be reproducible and supported by test evidence.
+
+A difference between expected and actual behavior should only be reported as a defect when the expected behavior is supported by a requirement or a clearly documented acceptance criterion.
