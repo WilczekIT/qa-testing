@@ -22,11 +22,11 @@ Preconditions: Registration form is open.
 
 Expected Result: The field accepts the entered name.
 
-Actual Result: To be completed after test execution.
+Actual Result: Field accepts the entered name.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/first-name/TC-001-valid-first-name.png
 
 # TC-002 - Submit Form with Empty First Name
 
@@ -41,11 +41,11 @@ Type: Negative Testing
 
 Expected Result: The form should prevent submission if First Name is mandatory and display an appropriate validation message.
 
-Actual Result: To be completed after test execution.
+Actual Result: Form prevented when First Name is empty and validation message appears.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/first-name/TC-002-empty-first-name.png
 
 # 2. Last Name
 
@@ -61,11 +61,11 @@ Type: Positive Testing
 
 Expected Result: The field accepts the entered name.
 
-Actual Result: To be completed after test execution.
+Actual Result: Field accepts the entered last name.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/last-name/TC-003-valid-last-name.png
 
 # TC-004 - Submit Form with Empty Last Name
 
@@ -80,11 +80,11 @@ Type: Negative Testing
 
 Expected Result: The form should prevent submission if Last Name is mandatory.
 
-Actual Result: Not executed.
+Actual Result: The form prevent submission when Last Name is empty with message.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/last-name/TC-004-empty-last-name.png
 
 # 3. Email
 
