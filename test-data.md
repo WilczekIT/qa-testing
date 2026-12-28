@@ -21,8 +21,8 @@ All personal information used in this project is fictional.
 | Hobbies | Reading |
 | Picture | sample-image.png |
 | Current Address | 391 Trolleybus Street |
-| State | |
-| City | Boston |
+| State | Uttar Pradesh |
+| City | Agra |
 
 # 3. Invalid Test Data
 
