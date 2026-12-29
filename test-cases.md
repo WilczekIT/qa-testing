@@ -101,11 +101,11 @@ Type: Positive Testing
 
 Expected Result: The email address is accepted if it meets the application's validation rules.
 
-Actual Result: Not executed.
+Actual Result: The email address is accepted the validation rule.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/email/TC-005-valid-email.png
 
 # TC-006 - Enter Invalid Email Address
 
@@ -119,11 +119,11 @@ Type: Negative Testing
 
 Expected Result: The application should reject the invalid email format if email validation is implemented.
 
-Actual Result: Not executed.
+Actual Result: The application rejected invalid email format with message.
 
-Status: Not Run
+Status: Pass
 
-Evidence: 
+Evidence: screenshots/email/TC-006-invalid-email.png
 
 # TC-007 - Enter Email with Empty Value
 
@@ -138,11 +138,11 @@ Type: Negative Testing
 
 Expected Result: Record whether the form accepts an empty email or displays a validation message.
 
-Actual Result: Not executed.
+Actual Result: The form accepts an empty email and displays submitting of the form without email - "Not Provided".
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/email/TC-007-empty-email.png
 
 # 4. Gender
 
