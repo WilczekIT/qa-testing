@@ -11,6 +11,7 @@ Testing Type: Manual Testing
 # TC-001 - Enter Valid First Name
 
 Priority: High
+
 Type: Positive Testing
 
 Preconditions: Registration form is open.
@@ -31,6 +32,7 @@ Evidence: screenshots/first-name/TC-001-valid-first-name.png
 # TC-002 - Submit Form with Empty First Name
 
 Priority: High
+
 Type: Negative Testing
 
 # Test Steps:
@@ -52,6 +54,7 @@ Evidence: screenshots/first-name/TC-002-empty-first-name.png
 # TC-003 - Enter Valid Last Name
 
 Priority: High
+
 Type: Positive Testing
 
 # Test Steps:
@@ -70,6 +73,7 @@ Evidence: screenshots/last-name/TC-003-valid-last-name.png
 # TC-004 - Submit Form with Empty Last Name
 
 Priority: High
+
 Type: Negative Testing
 
 # Test Steps:
@@ -91,6 +95,7 @@ Evidence: screenshots/last-name/TC-004-empty-last-name.png
 # TC-005 – Enter Valid Email Address
 
 Priority: High
+
 Type: Positive Testing
 
 # Steps:
@@ -110,6 +115,7 @@ Evidence: screenshots/email/TC-005-valid-email.png
 # TC-006 - Enter Invalid Email Address
 
 Priority: High
+
 Type: Negative Testing
 
 # Steps:
@@ -128,6 +134,7 @@ Evidence: screenshots/email/TC-006-invalid-email.png
 # TC-007 - Enter Email with Empty Value
 
 Priority: Medium
+
 Type: Negative Testing
 
 # Steps:
@@ -149,6 +156,7 @@ Evidence: screenshots/email/TC-007-empty-email.png
 # TC-008 – Select Gender Option
 
 Priority: High
+
 Type: Functional Testing
 
 
@@ -162,15 +170,16 @@ Type: Functional Testing
 
 Expected Result: One gender option can be selected at a time.
 
-Actual Result: Not executed.
+Actual Result: One option of the gender can be selected at a time.
 
-Status: Not Run
+Status: Pass
 
-Evidence: 
+Evidences: screenshots/gender/TC-008-gender-selection1.png, TC-008-gender-selection2.png and TC-008-gender-selection3.png
 
 # TC-009 - Submit Form Without Gender Selection
 
 Priority: High
+
 Type: Negative Testing
 
 
@@ -182,11 +191,11 @@ Type: Negative Testing
 
 Expected Result: The form should prevent submission if Gender is mandatory.
 
-Actual Result: Not executed.
+Actual Result: The form prevented submission and show message.
 
-Status: Not Run
+Status: Pass
 
-Evidence:
+Evidence: screenshots/gender/TC-009-empty-gender.png
 
 # 5. Mobile Number
 
