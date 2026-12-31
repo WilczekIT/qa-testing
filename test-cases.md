@@ -173,7 +173,10 @@ Actual Result: One option of the gender can be selected at a time.
 
 Status: PASS
 
-Evidences: screenshots/gender/TC-008-gender-selection1.png, TC-008-gender-selection2.png and TC-008-gender-selection3.png
+Evidences: 
+- screenshots/gender/TC-008-gender-selection1.png
+- screenshots/gender/TC-008-gender-selection2.png
+- screenshots/gender/TC-008-gender-selection3.png
 
 # TC-009 - Submit Form Without Gender Selection
 
@@ -280,6 +283,7 @@ Evidence: screenshots/mobile/TC-013-invalid-mobile-characters.png
 # TC-014 – Select Date of Birth
 
 Priority: Medium
+
 Type: Functional Testing
 
 # Steps:
@@ -294,13 +298,16 @@ Actual Result: Selected date is displayed in the field.
 
 Status: PASS
 
-Evidence: screenshots/date-of-birth/TC-014-date-selection.png, TC-014-date-selection2.png
+Evidence: 
+- screenshots/date-of-birth/TC-014-date-selection.png
+- screenshots/date-of-birth/TC-014-date-selection2.png
 
 # 7. Subjects
 
 # TC-015 – Search and Select Subject
 
 Priority: Medium
+
 Type: Functional Testing
 
 # Steps:
@@ -312,17 +319,20 @@ Type: Functional Testing
 
 Expected Result: The selected subject is displayed in the field.
 
-Actual Result: Not executed.
+Actual Result: The selected subject name is displayed in the field and also you can add more subjects in the field.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence:
+- screenshots/subjects/TC-015-subject-selection.png
+- screenshots/subjects/TC-015-subject-selection-submitting-form.png
 
 # 8. Hobbies
 
 # TC-016 – Select Multiple Hobbies
 
 Priority: Medium
+
 Type: Functional Testing
 
 # Steps:
@@ -334,17 +344,20 @@ Type: Functional Testing
 
 Expected Result: Multiple hobby options can be selected independently.
 
-Actual Result: Not executed.
+Actual Result: You can select all hobbies independently.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence:
+- screenshots/hobbies/TC-016-multiple-hobbies.png
+- screenshots/hobbies/TC-016-multiple-hobbies-with-submitting.form
 
 # 9. Picture Upload
 
 # TC-017 – Upload Valid Image File
 
 Priority: Medium
+
 Type: Functional Testing
 
 # Steps:
@@ -364,6 +377,7 @@ Evidence:
 # TC-018 – Upload Unsupported File Type
 
 Priority: Medium
+
 Type: Negative Testing
 
 # Steps:
@@ -384,6 +398,7 @@ Evidence:
 # TC-019 – Enter Current Address
 
 Priority: Low
+
 Type: Functional Testing
 
 # Steps:
@@ -404,6 +419,7 @@ Evidence:
 # TC-020 – Select State and City
 
 Priority: High
+
 Type: Functional Testing
 
 # Steps:
@@ -427,6 +443,7 @@ Evidence:
 # TC-021 – Submit Form with Valid Data
 
 Priority: High
+
 Type: End-to-End Testing
 
 # Steps:
@@ -455,6 +472,7 @@ Evidence:
 # TC-022 – Submit Form with Missing Required Fields
 
 Priority: High
+
 Type: Negative Testing
 
 # Steps:
