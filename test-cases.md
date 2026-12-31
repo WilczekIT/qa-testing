@@ -25,7 +25,7 @@ Expected Result: The field accepts the entered name.
 
 Actual Result: Field accepts the entered name.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/first-name/TC-001-valid-first-name.png
 
@@ -45,7 +45,7 @@ Expected Result: The form should prevent submission if First Name is mandatory a
 
 Actual Result: Form prevented when First Name is empty and validation message appears.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/first-name/TC-002-empty-first-name.png
 
@@ -66,7 +66,7 @@ Expected Result: The field accepts the entered name.
 
 Actual Result: Field accepts the entered last name.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/last-name/TC-003-valid-last-name.png
 
@@ -86,7 +86,7 @@ Expected Result: The form should prevent submission if Last Name is mandatory.
 
 Actual Result: The form prevent submission when Last Name is empty with message.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/last-name/TC-004-empty-last-name.png
 
@@ -108,7 +108,7 @@ Expected Result: The email address is accepted if it meets the application's val
 
 Actual Result: The email address is accepted the validation rule.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/email/TC-005-valid-email.png
 
@@ -127,7 +127,7 @@ Expected Result: The application should reject the invalid email format if email
 
 Actual Result: The application rejected invalid email format with message.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/email/TC-006-invalid-email.png
 
@@ -147,7 +147,7 @@ Expected Result: Record whether the form accepts an empty email or displays a va
 
 Actual Result: The form accepts an empty email and displays submitting of the form without email - "Not Provided".
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/email/TC-007-empty-email.png
 
@@ -158,7 +158,6 @@ Evidence: screenshots/email/TC-007-empty-email.png
 Priority: High
 
 Type: Functional Testing
-
 
 # Steps:
 
@@ -172,7 +171,7 @@ Expected Result: One gender option can be selected at a time.
 
 Actual Result: One option of the gender can be selected at a time.
 
-Status: Pass
+Status: PASS
 
 Evidences: screenshots/gender/TC-008-gender-selection1.png, TC-008-gender-selection2.png and TC-008-gender-selection3.png
 
@@ -181,7 +180,6 @@ Evidences: screenshots/gender/TC-008-gender-selection1.png, TC-008-gender-select
 Priority: High
 
 Type: Negative Testing
-
 
 # Steps:
 
@@ -193,7 +191,7 @@ Expected Result: The form should prevent submission if Gender is mandatory.
 
 Actual Result: The form prevented submission and show message.
 
-Status: Pass
+Status: PASS
 
 Evidence: screenshots/gender/TC-009-empty-gender.png
 
@@ -202,6 +200,7 @@ Evidence: screenshots/gender/TC-009-empty-gender.png
 # TC-010 - Enter Valid 10-Digit Mobile Number
 
 Priority: High
+
 Type: Positive Testing
 
 # Steps:
@@ -212,15 +211,16 @@ Type: Positive Testing
 
 Expected Result: A 10-digit number is accepted if it satisfies the application's validation rules.
 
-Actual Result: Not executed.
+Actual Result: A 10-digit number is accepted in validation application rules.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence: screenshots/mobile/TC-010-valid-mobile.png
 
 # TC-011 - Enter Mobile Number with Less Than 10 Digits
 
 Priority: High
+
 Type: Negative Testing
 
 # Steps:
@@ -230,15 +230,16 @@ Type: Negative Testing
 
 Expected Result: The application should reject a number that does not contain 10 digits.
 
-Actual Result: Not executed.
+Actual Result: The application rejects a short number that does not contain 10 digits.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence: screenshots/mobile/TC-011-short-mobile.png
 
 # TC-012 - Enter Mobile Number with More Than 10 Digits
 
 Priority: High
+
 Type: Negative Testing
 
 # Steps:
@@ -248,15 +249,16 @@ Type: Negative Testing
 
 Expected Result: The application should reject a number that contains more than 10 digits.
 
-Actual Result: Not executed.
+Actual Result: The application prevents entering more than 10 digits. Only a maximum of 10 digits can be entered.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence: screenshots/mobile/TC-012-mobile-max-10-digits.png
 
 # TC-013 - Enter Alphabetic Characters in Mobile Field
 
 Priority: Medium
+
 Type: Negative Testing
 
 # Steps:
@@ -267,11 +269,11 @@ Type: Negative Testing
 
 Expected Result: Alphabetic characters should not be accepted as a valid mobile number.
 
-Actual Result: Not executed.
+Actual Result: The alphabetic characters it is not accepted as a valid mobile number and message appears "Mobile number must be exactly 10 digits".
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence: screenshots/mobile/TC-013-invalid-mobile-characters.png
 
 # 6. Date of Birth
 
@@ -288,11 +290,11 @@ Type: Functional Testing
 
 Expected Result: The selected date is displayed in the field.
 
-Actual Result: Not executed.
+Actual Result: Selected date is displayed in the field.
 
-Status: Not Run
+Status: PASS
 
-Evidence: 
+Evidence: screenshots/date-of-birth/TC-014-date-selection.png, TC-014-date-selection2.png
 
 # 7. Subjects
 
@@ -468,3 +470,35 @@ Actual Result: Not executed.
 Status: Not Run
 
 Evidence: 
+
+# TC-023 – Clear Date of Birth Field Using Backspace
+
+Priority: High
+
+Type: Negative Testing / Exploratory Testing
+
+Preconditions:
+
+- Student Registration Form is open.
+
+- Date of Birth field is available.
+
+- A valid date has been selected.
+
+# Test Steps:
+
+1. Open the Student Registration Form.
+2. Select a valid date in the Date of Birth field.
+3. Click inside the Date of Birth field.
+4. Press Backspace to remove the selected date.
+5. Observe the application behavior.
+6. Check whether the registration form remains visible.
+7. Verify whether other form fields are still accessible.
+
+Expected Result: The Date of Birth field should be cleared without causing the application to crash. The registration form should remain visible and functional. If the date is mandatory, an appropriate validation message should be displayed.
+
+Actual Result: After pressing Backspace and clearing the Date of Birth field, the entire webpage becomes blank. The browser console displays an uncaught JavaScript TypeError: Cannot read properties of null.
+
+Status: FAIL
+
+Evidence: screenshots/date-of-birth/TC-023-date-field-cleared-page-crash.png, screenshots/bug-reports/BUG-001-date-field-clear-console-error.png
