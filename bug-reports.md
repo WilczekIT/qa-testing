@@ -7,39 +7,58 @@ Only defects confirmed during actual test execution should be documented here.
 
 # 2. Bug Report
 
-# BUG-XXX - description would be here
+# BUG-001 - Application Crashes When Clearing Date of Birth Field
+
+Severity: High
+
+Priority: High
+
+Status: New
 
 # Environment:
 
 - Application: QA Practice
 - Operating System: Windows
 - Browser: Google Chrome
-- Browser Version:
+- Browser Version: 159.0.8154.113
 
-# Preconditions:
+Preconditions: Student Registration Form is open and a valid Date of Birth has been selected.
 
 # Steps to reproduce:
 
-# Expected Result:
+1. Open the Student Registration Form.
+2. Select a valid date in the Date of Birth field.
+3. Click inside the Date of Birth field.
+4. Press Backspace to clear the selected date.
+5. Observe the application behavior.
+6. Open Developer Tools and inspect the Console.
 
-# Actual Result:
+Expected Result: The date should be removed from the field without affecting the rest of the application. The registration form should remain visible and functional.
 
-# Severity:
+Actual Result:
 
-# Priority:
+After clearing the Date of Birth field, the entire webpage becomes blank.
 
-# Status:
+The browser console displays an uncaught JavaScript TypeError:
+
+"Cannot read properties of null
+
+The error occurs in the triggerDateCrash function".
 
 # Evidence:
+
+- screenshots/date-of-birth/TC-023-date-field-cleared-page-crash.png
+
+- screenshots/bug-reports/BUG-001-date-field-clear-console-error.png
 
 # 3. Defect Summary
 
 | Bug ID | Title | Severity | Priority | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| No confirmed defects documented yet | - | - | - | - |
+| BUG-001 | Application Crashes When Clearing Date of Birth Field | High | High | New |
 
 # 4. Notes
 
-All reported defects must be reproducible and supported by test evidence.
+The issue appears to be related to JavaScript error handling when the Date of Birth field is cleared.
 
-A difference between expected and actual behavior should only be reported as a defect when the expected behavior is supported by a requirement or a clearly documented acceptance criterion.
+The defect should be investigated and retested after a fix is implemented.
