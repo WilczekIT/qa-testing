@@ -105,7 +105,7 @@ The main objectives are:
 | Application | QA Practice |
 | Operating System | Windows |
 | Browser | Google Chrome |
-| Browser Version |  |
+| Browser Version | 159.0.8154.113 |
 | Testing Method | Manual |
 | Documentation | GitHub/Markdown | 
 | Evidence | PNG screenshots |
