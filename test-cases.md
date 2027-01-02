@@ -368,11 +368,13 @@ Type: Functional Testing
 
 Expected Result: The selected filename is displayed in the upload field.
 
-Actual Result: Not executed.
+Actual Result: The selected filename is displayed properly in the upload field.
 
-Status: Not Run
+Status: PASS
 
 Evidence: 
+- screenshots/picture/TC-017-valid-picture-upload.png
+- screenshots/picture/TC-017-valid-picture-upload-with-submission.png
 
 # TC-018 – Upload Unsupported File Type
 
@@ -387,11 +389,14 @@ Type: Negative Testing
 
 Expected Result: Record whether the application accepts or rejects the file and whether an appropriate validation message is displayed.
 
-Actual Result: Not executed.
+Actual Result: The application accepts the PDF file and displays its filename in the upload field. After submitting the form, the PDF filename is also displayed in the submission confirmation.
 
-Status: Not Run
+Status: FAIL
 
-Evidence: 
+Evidence:
+- screenshots/picture/TC-018-unsupported-file-pdf.png
+- screenshots/submission/TC-018-pdf-file-accepted.png
+- screenshots/picture/TC-18-unsupported-file-pdf-all-files-selected.png
 
 # 10. Current Address
 
