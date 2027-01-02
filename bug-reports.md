@@ -51,14 +51,67 @@ The error occurs in the triggerDateCrash function".
 
 - screenshots/bug-reports/BUG-001-date-field-clear-console-error.png
 
+# BUG-002 - PDF File Accepted in Picture Upload Field
+
+Severity: Medium
+
+Priority: Medium
+
+Status: New
+
+# Environment:
+
+- Application: QA Practice
+
+- Module: Student Registration Form
+
+- Browser: Google Chrome
+
+- Operating System: Windows
+
+Preconditions: Student Registration Form is open.
+
+# Steps to Reproduce:
+
+1. Open the Picture upload field.
+2. Select a PDF file instead of an image.
+3. Complete the registration form.
+4. Click Submit.
+5. Observe the submission confirmation.
+
+Expected Result: The application should reject PDF files if the Picture field is intended to accept image files only.
+
+Actual Result:
+
+The application accepts the PDF file and displays its filename in the registration confirmation.
+
+Impact:
+
+Users can upload a file format that may not be intended for the Picture field.
+
+# Evidence:
+
+- screenshots/picture/TC-018-unsupported-file-pdf.png
+
+- screenshots/submission/TC-018-pdf-file-accepted.png
+
+- screenshots/picture/TC-018-unsupported-file-pdf-all-files-selected
+
 # 3. Defect Summary
 
 | Bug ID | Title | Severity | Priority | Status |
 | :--- | :--- | :--- | :--- | :--- |
 | BUG-001 | Application Crashes When Clearing Date of Birth Field | High | High | New |
+| BUG-002 | PDF File Accepted in Picture Upload Field | Medium | Medium | New |
 
 # 4. Notes
+
+BUG-001
 
 The issue appears to be related to JavaScript error handling when the Date of Birth field is cleared.
 
 The defect should be investigated and retested after a fix is implemented.
+
+BUG-002
+
+The expected file format restrictions should be confirmed against the application requirements before treating this behavior as a confirmed defect.
